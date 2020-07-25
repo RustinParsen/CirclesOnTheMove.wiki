@@ -10,3 +10,6 @@ Here Are the Initial Task to be completed by Developer , Rustin Parsen
 * **Create empty Canvas with variable size depending to the Screen** --NOT STARTED
 * **Implement a function to create a random size circle and place it on random location on Canvas**  --NOT STARTED
 
+-------------------------------
+Link to the Video :
+https://www.youtube.com/watch?v=EO6OkltgudE
