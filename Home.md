@@ -1,0 +1,10 @@
+Welcome to the CirclesOnTheMove
+
+The objective of this Application is to create
+Beautiful Random visual effects with Circles on the browser .
+
+Here Are the Initial Task to be completed by Developer , Rustin Parsen 
+
+* **Create empty Canvas with variable size depending to the Screen**
+* **Implement a function to create a random size circle and place it on random location on Canvas** 
+
