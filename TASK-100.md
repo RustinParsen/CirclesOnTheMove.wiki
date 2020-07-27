@@ -1,7 +1,8 @@
 # TASK 100
 
 # 1. **Create CANVAS that Fills Entire Size of the Screen**
-# 2. **Add Structure to Update the Screen by FPS and Draw something on Screen**
+# 2. **Draw 3 Rectangular on the Screen**
+# 3. **After you are done .. Check-in your Code to GitHub Repository**
 
 
 
